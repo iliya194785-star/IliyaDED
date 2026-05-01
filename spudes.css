@@ -1,0 +1,189 @@
+/* ====================== ОСНОВНІ СТИЛІ ====================== */
+html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    font-family: 'Arial', 'Helvetica Neue', Helvetica, sans-serif;
+    color: #e0e0e0;
+    background: #0a0a0a;
+}
+
+/* Задній фон сайту */
+body {
+    background-image: url('https://images.unsplash.com/photo-1506318137071-a8e063b4bec0');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Основний контейнер контенту */
+.content {
+    background-color: rgba(15, 23, 42, 0.92);
+    padding: 40px 45px;
+    border-radius: 12px;
+    max-width: 1150px;
+    margin: 25px auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+    line-height: 1.75;
+}
+
+/* Навігаційна панель */
+.topnav {
+    background-color: rgba(15, 23, 42, 0.95);
+    padding: 16px 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    text-align: left;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+}
+
+.topnav a {
+    color: #e0e0e0;
+    margin-right: 22px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.topnav a:hover {
+    color: #60a5fa;
+    transform: translateY(-2px);
+}
+
+.topnav a.active {
+    color: #60a5fa;
+    font-weight: 600;
+    border-bottom: 3px solid #60a5fa;
+}
+
+/* Заголовки */
+h1, h2, h3 {
+    color: #60a5fa;
+    margin-top: 1.4em;
+}
+
+h1 {
+    font-size: 2.4em;
+    margin-bottom: 0.3em;
+}
+
+h2 {
+    font-size: 1.85em;
+}
+
+h3 {
+    font-size: 1.45em;
+    color: #93c5fd;
+}
+
+/* Зображення */
+img {
+    border-radius: 10px;
+    max-width: 100%;
+    height: auto;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+    transition: transform 0.4s ease;
+}
+
+img:hover {
+    transform: scale(1.03);
+}
+
+.leftimg {
+    float: left;
+    margin: 12px 25px 15px 0;
+    width: 45%;
+}
+
+.rightimg {
+    float: right;
+    margin: 12px 0 15px 25px;
+    width: 55%;
+}
+
+/* Цитати */
+.quote {
+    background-color: rgba(30, 58, 138, 0.55);
+    border-left: 6px solid #60a5fa;
+    padding: 22px 28px;
+    margin: 30px 0;
+    font-style: italic;
+    font-size: 1.15em;
+    line-height: 1.65;
+    color: #e0f2fe;
+    border-radius: 0 8px 8px 0;
+}
+
+/* Копірайт */
+.footer {
+    text-align: center;
+    margin: 60px auto 30px;
+    padding: 25px;
+    color: #94a3b8;
+    font-size: 0.96em;
+    max-width: 1150px;
+}
+
+/* Посилання */
+a {
+    color: #60a5fa;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #93c5fd;
+}
+
+/* YouTube відео */
+iframe {
+    width: 100%;
+    max-width: 1000px;
+    height: 520px;
+    border-radius: 12px;
+    margin: 25px 0;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+/* Анімація появи контенту */
+.content {
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Анімація для заголовків */
+h1, h2, h3 {
+    animation: titleGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes titleGlow {
+    from { text-shadow: 0 0 8px rgba(96, 165, 250, 0.4); }
+    to   { text-shadow: 0 0 20px rgba(96, 165, 250, 0.7); }
+}
+
+/* Галерея (для sludes.html) */
+.cssSlider {
+    margin: 40px 0;
+}
+
+.cssSlider img {
+    transition: all 0.4s ease;
+}
+
+.cssSlider img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+}
